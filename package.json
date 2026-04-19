@@ -1,0 +1,34 @@
+{
+  "name": "page-collector-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that stores and queries browsing history in SQLite for context-efficient retrieval",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iorifuseya/page-collector-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "browsing-history",
+    "sqlite",
+    "claude",
+    "context-window"
+  ],
+  "engines": {
+    "node": ">=23"
+  },
+  "bin": {
+    "page-collector-mcp": "./src/server.js",
+    "page-collector-import": "./src/import.js"
+  },
+  "scripts": {
+    "import": "node src/import.js",
+    "start": "node src/server.js",
+    "test": "node test/smoke.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
