@@ -24,7 +24,7 @@ An MCP server that stores browsing history in SQLite and exposes targeted query 
 ## Installation
 
 ```bash
-git clone https://github.com/iorifuseya/page-collector-mcp.git
+git clone https://github.com/yuziri-open/page-collector-mcp.git
 cd page-collector-mcp
 npm install
 ```
@@ -231,4 +231,4 @@ The smoke tests run the importer against the default source file, verify row cou
 
 ## License
 
-MIT — Copyright 2026 Iori Fuseya
+MIT — Copyright 2026 yuziri-open contributors

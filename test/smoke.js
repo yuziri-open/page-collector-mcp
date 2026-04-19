@@ -4,7 +4,7 @@
  * Purpose : Verify import + all three tool logic functions against real data.
  *           Uses only node:assert and node:child_process — no test framework.
  * Created : 2026-04-14
- * Author  : Dev-Forge (Iori.corp)
+ * Author  : yuziri-open
  *
  * Usage:
  *   node test/smoke.js

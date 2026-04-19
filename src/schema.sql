@@ -1,7 +1,7 @@
 -- page-collector-mcp schema
 -- Purpose: Normalised storage for browsing history exported by page-collector-data.json
 -- Created: 2026-04-14
--- Author: Dev-Forge (Iori.corp)
+-- Author: yuziri-open
 
 PRAGMA journal_mode = WAL;
 PRAGMA foreign_keys = ON;

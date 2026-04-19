@@ -5,7 +5,7 @@
  * Purpose : One-shot idempotent importer.  Re-running is safe; duplicates are
  *           skipped via UNIQUE(url, timestamp).
  * Created : 2026-04-14
- * Author  : Dev-Forge (Iori.corp)
+ * Author  : yuziri-open
  *
  * Usage:
  *   node src/import.js [--source <json-path>] [--db <sqlite-path>]

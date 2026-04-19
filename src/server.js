@@ -6,7 +6,7 @@
  *           answer questions about visited pages without loading the entire
  *           1.98 MB JSON file into context.
  * Created : 2026-04-14
- * Author  : Dev-Forge (Iori.corp)
+ * Author  : yuziri-open
  *
  * Tools exposed:
  *   search_pages      — full-text LIKE search across title/description/headings/chat

@@ -3,7 +3,7 @@
  *
  * Purpose : open (or create) the SQLite database and initialise schema.
  * Created : 2026-04-14
- * Author  : Dev-Forge (Iori.corp)
+ * Author  : yuziri-open
  *
  * Note: uses Node.js built-in `node:sqlite` (available Node ≥ 23, experimental).
  *       No native addon build required — zero extra dependencies.
